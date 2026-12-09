@@ -1,16 +1,73 @@
-# React + Vite
+# Ops Brain – Industrial Knowledge Intelligence Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Ops Brain is an industrial knowledge intelligence prototype designed to help plant engineers access operational information, explore equipment relationships, analyse maintenance issues, and identify potential safety and compliance gaps through an interactive web application.
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Expert Copilot:** Provides a conversational interface for accessing industrial operational knowledge.
+- **Knowledge Graph:** Explores relationships between equipment, documents, personnel, and regulations.
+- **Maintenance & Root Cause Analysis:** Supports investigation of equipment failures and maintenance-related issues.
+- **Compliance Checker:** Helps identify potential gaps in operational and safety compliance.
+- **Lessons Learned:** Helps explore recurring patterns in incidents and inspection records.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- JSX
+- Lucide React
 
-## Expanding the Oxlint configuration
+## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The prototype uses sample industrial plant documentation covering equipment and operational topics such as pumps, storage tanks, compressors, and pressure vessels.
+
+It brings together operational knowledge, maintenance information, and compliance-related information in one interactive interface.
+
+## Project Structure
+
+```text
+ETAIHackathon/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   ├── main.jsx
+│   └── opsbrain.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Running the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ManyaJ24/ETAIHackathon.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd ETAIHackathon
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+Developed as a hackathon project.
